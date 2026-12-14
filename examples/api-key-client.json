@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "grades": {
+      "url": "https://mcp.grades.com/mcp",
+      "headers": { "Authorization": "Bearer YOUR_GRADES_API_KEY" }
+    }
+  }
+}

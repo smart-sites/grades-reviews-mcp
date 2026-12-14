@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.grades/review-management",
+  "title": "Grades.com: Review Management",
+  "description": "Grades.com Reviews MCP: read reviews, draft replies, send review requests, check AI Reputation.",
+  "version": "0.105.0",
+  "websiteUrl": "https://www.grades.com/product/reviews-mcp",
+  "icons": [
+    { "src": "https://www.grades.com/icon.svg", "mimeType": "image/svg+xml", "sizes": ["any"] },
+    { "src": "https://www.grades.com/icon-48.png", "mimeType": "image/png", "sizes": ["48x48"] },
+    { "src": "https://www.grades.com/icon-96.png", "mimeType": "image/png", "sizes": ["96x96"] },
+    { "src": "https://www.grades.com/icon-192.png", "mimeType": "image/png", "sizes": ["192x192"] },
+    { "src": "https://www.grades.com/icon-512.png", "mimeType": "image/png", "sizes": ["512x512"] }
+  ],
+  "remotes": [
+    { "type": "streamable-http", "url": "https://mcp.grades.com/mcp" }
+  ]
+}
