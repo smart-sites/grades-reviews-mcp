@@ -88,6 +88,9 @@ Add the server under **Cursor Settings > MCP**, or put this in `~/.cursor/mcp.js
 }
 ```
 
+The repository also carries a Cursor plugin manifest ([`.cursor-plugin/plugin.json`](.cursor-plugin/plugin.json)) with
+the same server in [`mcp.json`](mcp.json).
+
 ### Gemini CLI
 
 Gemini CLI uses a secret API key. Create one in your dashboard under **Reviews MCP & API**
@@ -104,6 +107,10 @@ businesses, put it in the `GRADES_API_KEY` environment variable and add this und
 
 Start `gemini` in a folder you trust and check that `/mcp list` shows `grades` connected. Setup and FAQ:
 https://www.grades.com/integrations/gemini
+
+This repository is also a Gemini CLI extension ([`gemini-extension.json`](gemini-extension.json)):
+`gemini extensions install https://github.com/smart-sites/grades-reviews-mcp` adds the server with OAuth sign-in
+(`/mcp auth grades`). The API-key setup above is the path we have tested end to end.
 
 ### Any other MCP client or agent
 
