@@ -1,0 +1,13 @@
+{
+  "name": "grades-reviews-mcp",
+  "version": "1.0.0",
+  "description": "Grades.com Reviews MCP: read and search your reviews, draft replies you confirm, send review requests and check AI Reputation.",
+  "mcpServers": {
+    "grades": {
+      "httpUrl": "https://mcp.grades.com/mcp",
+      "oauth": {
+        "enabled": true
+      }
+    }
+  }
+}

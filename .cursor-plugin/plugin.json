@@ -1,0 +1,15 @@
+{
+  "name": "grades-reviews-mcp",
+  "displayName": "Grades.com Reviews MCP",
+  "version": "1.0.0",
+  "description": "Connect Cursor to the Grades.com Reviews MCP: read and search your reviews, draft replies you confirm, send review requests and check AI Reputation.",
+  "author": {
+    "name": "Grades.com",
+    "email": "support@grades.com"
+  },
+  "homepage": "https://www.grades.com/product/reviews-mcp",
+  "repository": "https://github.com/smart-sites/grades-reviews-mcp",
+  "license": "Apache-2.0",
+  "keywords": ["reviews", "review-management", "reputation-management", "google-reviews", "mcp"],
+  "logo": "assets/icon-512.png"
+}
