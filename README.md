@@ -4,6 +4,8 @@
 
 # Grades.com Reviews MCP
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-smart-sites-grades-reviews-mcp-38108c8e/badge.svg)](https://www.tensorblock.co/mcp/servers/github-smart-sites-grades-reviews-mcp-38108c8e)
+
 Connect Claude, ChatGPT, Cursor and other AI clients to your Grades.com account. Your assistant reads and searches
 your reviews from every site and location, drafts replies in your voice and posts the ones you confirm.
 
