@@ -123,6 +123,15 @@ This repository is also a Gemini CLI extension ([`gemini-extension.json`](gemini
 `gemini extensions install https://github.com/smart-sites/grades-reviews-mcp` adds the server with OAuth sign-in
 (`/mcp auth grades`). The API-key setup above is the path we have tested end to end.
 
+### Agent skill (Claude Code, Codex, Cursor, Gemini CLI and other agents)
+
+The `review-management` skill in [`skills/`](skills/review-management/SKILL.md) follows the open Agent Skills format. Install
+it into any agent that reads skills, then connect the server as described for your client:
+
+```sh
+npx skills add smart-sites/grades-reviews-mcp
+```
+
 ### Any other MCP client or agent
 
 Any client that connects to a remote MCP server over Streamable HTTP with OAuth 2.1 uses the same sign-in. An agent that
