@@ -1,0 +1,22 @@
+{
+  "name": "grades-reviews",
+  "version": "1.0.0",
+  "description": "Grades.com review management for Claude Code: connects the hosted Grades.com Reviews MCP (read and search reviews, draft replies you confirm, send review requests, check AI Reputation) and adds a review-management skill.",
+  "author": {
+    "name": "Grades.com",
+    "email": "support@grades.com",
+    "url": "https://www.grades.com"
+  },
+  "homepage": "https://www.grades.com/product/reviews-mcp",
+  "repository": "https://github.com/smart-sites/grades-reviews-mcp",
+  "license": "Apache-2.0",
+  "keywords": [
+    "reviews",
+    "review-management",
+    "reputation-management",
+    "google-reviews",
+    "mcp",
+    "grades-com"
+  ],
+  "privacyPolicyUrl": "https://www.grades.com/privacy-policy"
+}
