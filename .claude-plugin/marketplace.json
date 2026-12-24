@@ -1,0 +1,19 @@
+{
+  "name": "grades",
+  "owner": {
+    "name": "Grades.com",
+    "email": "support@grades.com"
+  },
+  "metadata": {
+    "description": "Grades.com review management plugins for Claude Code."
+  },
+  "plugins": [
+    {
+      "name": "grades-reviews",
+      "source": "./",
+      "description": "Grades.com review management: the hosted Reviews MCP server plus a review-management skill for replies, review requests, reports and AI Reputation.",
+      "category": "productivity",
+      "homepage": "https://www.grades.com/product/reviews-mcp"
+    }
+  ]
+}

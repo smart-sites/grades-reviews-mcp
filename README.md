@@ -64,6 +64,17 @@ claude mcp add --transport http grades https://mcp.grades.com/mcp
 
 Then type `/mcp`, pick `grades` and choose **Authenticate**. A project-scoped config is in [`.mcp.json`](.mcp.json).
 
+Or install this repository as a Claude Code plugin, which adds the same server plus a `review-management` skill
+([`skills/review-management/SKILL.md`](skills/review-management/SKILL.md)) for replies, review requests, reports and
+AI Reputation:
+
+```
+/plugin install grades-reviews --marketplace smart-sites/grades-reviews-mcp
+```
+
+On older versions: `/plugin marketplace add smart-sites/grades-reviews-mcp`, then `/plugin install grades-reviews@grades`.
+Then `/mcp` > `grades` > **Authenticate**.
+
 ### ChatGPT (web)
 
 1. Open `chatgpt.com/plugins`, click **Add** at the top right and choose **Add custom MCP server**.
