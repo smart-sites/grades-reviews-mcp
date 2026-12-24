@@ -3,7 +3,7 @@
   "name": "com.grades/review-management",
   "title": "Grades.com: Review Management",
   "description": "Grades.com Reviews MCP: read reviews, draft replies, send review requests, check AI Reputation.",
-  "version": "0.105.0",
+  "version": "0.130.0",
   "websiteUrl": "https://www.grades.com/product/reviews-mcp",
   "icons": [
     { "src": "https://www.grades.com/icon.svg", "mimeType": "image/svg+xml", "sizes": ["any"] },
