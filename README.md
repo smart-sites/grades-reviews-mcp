@@ -132,6 +132,23 @@ it into any agent that reads skills, then connect the server as described for yo
 npx skills add smart-sites/grades-reviews-mcp
 ```
 
+### Agent Foundation (a13n)
+
+Connect over Streamable HTTP with OAuth 2.1 dynamic client registration via the
+[Grades.com Reviews listing on Agent Foundation](https://a13n.dev/integrations/#grades-com), or add this Harness UI
+configuration:
+
+```yaml
+schema_version: "2"
+kind: mcp_server
+id: mcp-grades-com
+name: Grades.com Reviews
+transport:
+  url: https://mcp.grades.com/mcp
+  oauth:
+    registration: dcr
+```
+
 ### Any other MCP client or agent
 
 Any client that connects to a remote MCP server over Streamable HTTP with OAuth 2.1 uses the same sign-in. An agent that
